@@ -52,22 +52,22 @@ Who had a better chance of surviving the Titanic? In this project I load the pas
 ## 📊 Visual Insights
 
 ### Age Distribution
-![Age histogram](images/age_histogram.png)
+![Age histogram](age_histogram.png)
 
 Most passengers with a recorded age were around 20 to 40 years old.
 
 ### Survival by Sex
-![Survival by sex](images/survival_by_sex.png)
+![Survival by sex](survival_by_sex.png)
 
 74.2% of women survived, compared with 18.9% of men.
 
 ### Survival by Class
-![Survival by class](images/survival_by_class.png)
+![Survival by class](survival_by_class.png)
 
 First class: 63.0%, second: 47.3%, third: 24.2%.
 
 ### Correlation Heatmap
-![Correlation heatmap](images/correlation_heatmap.png)
+![Correlation heatmap](correlation_heatmap(1).png)
 
 Class has a negative link with survival (-0.34) and fare a positive one (0.26). Correlation does not mean cause.
 
