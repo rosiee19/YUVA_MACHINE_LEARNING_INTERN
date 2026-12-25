@@ -51,16 +51,16 @@ A model learns only as well as its data allows. This week I cleaned, encoded, sc
 
 ## 📸 Screenshots
 ### Missing Values
-![Missing values](images/missing_values.png)
+![Missing values](missing_values.png)
 
 ### Train and Test Split
-![Train test split](images/train_test_split.png)
+![Train test split](train_test_split.png)
 
 ### Encoded Data
-![Encoded data](images/encoded_data.png)
+![Encoded data](encoded_data.png)
 
 ### Scaled Data
-![Scaled data](images/scaled_data.png)
+![Scaled data](scaled_data.png)
 
 ## 🚀 How to Run
 1. Open the Colab link above
