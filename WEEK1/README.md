@@ -67,7 +67,7 @@ Most passengers with a recorded age were around 20 to 40 years old.
 First class: 63.0%, second: 47.3%, third: 24.2%.
 
 ### Correlation Heatmap
-![Correlation heatmap](correlation_heatmap(1).png)
+![Correlation heatmap](correlation_heatmap (1).png)
 
 Class has a negative link with survival (-0.34) and fare a positive one (0.26). Correlation does not mean cause.
 
