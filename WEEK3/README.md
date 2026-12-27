@@ -6,7 +6,7 @@
 
 ![Python](https://img.shields.io/badge/Python-3-blue) ![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-orange) ![Colab](https://img.shields.io/badge/Google-Colab-yellow)
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/rosiee19/intern-circle-week3/blob/main/week3_train_two_models.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1vkTcXRXytyXxlqi7_5RNjcM6a1vrc_wY#scrollTo=53e6a1f5)
 
 </div>
 
